@@ -1,1 +1,1 @@
-Welcome to the SawasdeeMC wiki!
+**คำสั่งพื้นฐานสำหรับ ผู้เล่นใหม่**
